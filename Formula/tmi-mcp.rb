@@ -4,8 +4,8 @@
 class TmiMcp < Formula
   desc "MCP server for threat modeling against a TMI server"
   homepage "https://github.com/ericfitz/tmi-mcp"
-  url "https://github.com/ericfitz/tmi-mcp/releases/download/v1.0.3/tmi-mcp-v1.0.3-macos-universal.tar.gz"
-  sha256 "093499c43f851b4820013b8c5b548b533aeb874b9ca64aff344e5c5675cff946"
+  url "https://github.com/ericfitz/tmi-mcp/releases/download/v1.1.0/tmi-mcp-v1.1.0-macos-universal.tar.gz"
+  sha256 "4d0a29c21866dd567de27f307b52bc74ec6dd9be264f495142c5d834c5844b20"
   license "Apache-2.0"
 
   # Prebuilt universal binary; no build dependencies. macOS only.
