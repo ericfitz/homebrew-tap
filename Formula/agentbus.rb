@@ -13,14 +13,14 @@ class Agentbus < Formula
   license "Apache-2.0"
 
   if OS.mac?
-    url "https://github.com/ericfitz/agentbus/releases/download/v1.20.0/agentbus-v1.20.0-macos-universal.tar.gz"
-    sha256 "023bd63200c3906377441eb14bfe6fcc15f4639eb3c7a10af9288d66012b1fea"
+    url "https://github.com/ericfitz/agentbus/releases/download/v1.21.0/agentbus-v1.21.0-macos-universal.tar.gz"
+    sha256 "6a7e9158f8911270162bbe64fdc7eda9584cba0f5f6ae38396d4309340b00ad6"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/ericfitz/agentbus/releases/download/v1.20.0/agentbus-v1.20.0-linux-amd64.tar.gz"
-    sha256 "307fc99fad32f36cbd2d075123c4633df5c64a19ab34c64412ebde307244b93c"
+    url "https://github.com/ericfitz/agentbus/releases/download/v1.21.0/agentbus-v1.21.0-linux-amd64.tar.gz"
+    sha256 "f7cd17e9d990488cd4b812acac3d42c1f678c13957e3cb66a1ce62d1a75adacb"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/ericfitz/agentbus/releases/download/v1.20.0/agentbus-v1.20.0-linux-arm64.tar.gz"
-    sha256 "346d528da5caa5fd771e15f7a9734783af3f53e29b30f2c5375949d05b4eee32"
+    url "https://github.com/ericfitz/agentbus/releases/download/v1.21.0/agentbus-v1.21.0-linux-arm64.tar.gz"
+    sha256 "9438e89eec52af788aba0ad708a372b48e9210527c7fc71aaf3d4e9bbbfa5ed6"
   end
 
   def install
@@ -30,8 +30,8 @@ class Agentbus < Formula
   def caveats
     <<~EOS
       Register agentbus with your coding harnesses once per machine:
-        agentbus init --global
-      Then run `agentbus init` inside each repository.
+        agentbus install
+      Then run `agentbus config` inside each repository.
     EOS
   end
 
