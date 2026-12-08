@@ -13,14 +13,14 @@ class Agentbus < Formula
   license "Apache-2.0"
 
   if OS.mac?
-    url "https://github.com/ericfitz/agentbus/releases/download/v1.23.1/agentbus-v1.23.1-macos-universal.tar.gz"
-    sha256 "5eb7a4c25ee408396e4989a6711c1cdff25f8c0b183ccab91a5e6a99cee05aea"
+    url "https://github.com/ericfitz/agentbus/releases/download/v1.23.2/agentbus-v1.23.2-macos-universal.tar.gz"
+    sha256 "c74c0e1ede3043db088d8c140641b954b8103601e8532e39eda7b79d51e9b91f"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/ericfitz/agentbus/releases/download/v1.23.1/agentbus-v1.23.1-linux-amd64.tar.gz"
-    sha256 "891ad1df7c3424bc16dd790bc02ecf4245168b6c3c83c87ad12b25d64713faca"
+    url "https://github.com/ericfitz/agentbus/releases/download/v1.23.2/agentbus-v1.23.2-linux-amd64.tar.gz"
+    sha256 "88184754128187fdaa4a74314bacb56fe1db6c7b93129701ce3bc9d600b0f120"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/ericfitz/agentbus/releases/download/v1.23.1/agentbus-v1.23.1-linux-arm64.tar.gz"
-    sha256 "40e6ae43188d994bb66d7a1c1b312bf3afc2cd506a69a77500e1f19c8306eb55"
+    url "https://github.com/ericfitz/agentbus/releases/download/v1.23.2/agentbus-v1.23.2-linux-arm64.tar.gz"
+    sha256 "b1feb761c460154a61ff5d0020010a17ff9522f843adb24748896f1af6576e98"
   end
 
   def install
